@@ -6,7 +6,7 @@ on:
       - main
     paths:
       - ".github/workflows/deploy.yml"
-      - "microsol-home.php"
+      
 
 jobs:
   deploy:
