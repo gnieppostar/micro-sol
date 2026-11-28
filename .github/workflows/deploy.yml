@@ -21,6 +21,6 @@ jobs:
           username: ${{ secrets.FTP_USERNAME }}
           password: ${{ secrets.FTP_PASSWORD }}
           protocol: ftps
-          local-dir: microsol/
-          server-dir: wp-content/themes/
+          local-dir: /designieppo/
+          server-dir: wp-content/themes/microsol/
           dangerous-clean-slate: false
