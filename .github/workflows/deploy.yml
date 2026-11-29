@@ -23,5 +23,5 @@ jobs:
           password: ${{ secrets.FTP_PASSWORD }}
           protocol: ftps
           local-dir: ./designieppo/
-          server-dir: wp-content/themes/microsol/
+          server-dir: ./
           dangerous-clean-slate: false
